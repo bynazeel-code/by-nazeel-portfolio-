@@ -2177,14 +2177,37 @@ img, video {
 }
 
 @media (max-width: 768px) {
+  .container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+  .section {
+    padding: 4.5rem 0;
+  }
+
+  .section-header,
+  .section-header-centered {
+    margin-bottom: 2.25rem;
+  }
+
+  /* Header & Glassmorphic Mobile Drawer */
+  .nav-container {
+    height: 68px;
+    padding: 0 1.25rem;
+  }
+
   .site-nav {
     position: fixed;
-    top: 76px;
+    top: 68px;
     left: 0;
     width: 100%;
-    background: #080808;
+    background: rgba(8, 8, 8, 0.97);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--border-subtle);
-    padding: 2rem;
+    padding: 1.75rem 1.5rem 2.25rem;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.85);
     transform: translateY(-150%);
     transition: transform var(--transition-normal);
   }
@@ -2196,7 +2219,13 @@ img, video {
   .nav-list {
     flex-direction: column;
     align-items: flex-start;
-    gap: 1.5rem;
+    gap: 1.25rem;
+  }
+
+  .nav-link {
+    font-size: 1.1rem;
+    padding: 0.35rem 0;
+    display: inline-block;
   }
 
   .header-email-link {
@@ -2215,32 +2244,288 @@ img, video {
     transform: translateY(-4px) rotate(-45deg);
   }
 
-  .shortform-grid {
-    grid-template-columns: 1fr;
-    max-width: 420px;
-    margin: 0 auto;
+  /* Hero Mobile Experience */
+  .hero-section {
+    min-height: 100svh;
+    padding-top: 84px;
+    padding-bottom: 2rem;
   }
 
-  .project-info-row {
-    grid-template-columns: 1fr;
+  .hero-top-meta {
+    font-size: 0.68rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-top: 0.5rem;
+  }
+
+  .meta-tag {
+    font-size: 0.68rem;
+  }
+
+  .hero-badge {
+    gap: 0.65rem;
+    margin-bottom: 1.15rem;
+  }
+
+  .hero-badge .badge-line {
+    width: 20px;
+  }
+
+  .hero-badge .badge-text {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+  }
+
+  .hero-title {
+    font-size: clamp(2.1rem, 9.5vw, 3.2rem);
+    letter-spacing: -0.025em;
+    line-height: 1.02;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-tagline {
+    font-size: 1.05rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 0.85rem;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    max-width: 300px;
+    padding: 0.9rem 1.5rem;
   }
 
   .hero-bottom-meta {
     flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    padding-top: 1.5rem;
+  }
+
+  /* About Section Mobile */
+  .about-grid {
+    gap: 2.25rem;
+  }
+
+  .portrait-image-box {
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .portrait-caption {
+    max-width: 340px;
+    margin: 0.85rem auto 0;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+
+  .editorial-body .lead-paragraph {
+    font-size: 1.08rem;
+  }
+
+  .editorial-body .secondary-paragraph {
+    font-size: 0.96rem;
+  }
+
+  .pillar-item {
+    gap: 1rem;
+  }
+
+  /* Showreel & Long-Form Mobile */
+  .showreel-section-title .title-line-1 {
+    font-size: clamp(2.2rem, 8vw, 3rem);
+  }
+
+  .showreel-section-title .title-line-2 {
+    font-size: clamp(1.2rem, 4.5vw, 1.6rem);
+  }
+
+  .showreel-featured-card,
+  .cinematic-card-compact {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .showreel-frame {
+    aspect-ratio: 16 / 9;
+  }
+
+  .cinematic-play-btn {
+    padding: 0.65rem 1.15rem;
+    gap: 0.6rem;
+  }
+
+  .cinematic-play-btn .play-icon-wrap {
+    width: 28px;
+    height: 28px;
+    font-size: 0.72rem;
+  }
+
+  .cinematic-play-btn .play-label {
+    font-size: 0.72rem;
+  }
+
+  .showreel-caption-row.showreel-caption-centered {
+    padding-top: 1.25rem;
+  }
+
+  .showreel-caption-centered .showreel-summary {
+    font-size: 0.94rem;
+    line-height: 1.65;
+  }
+
+  .compact-heading {
+    text-align: center;
+    font-size: 1.2rem;
+  }
+
+  /* Short-Form Section Mobile */
+  .shortform-showreel-card {
+    padding: 1.25rem;
+    gap: 1.75rem;
+  }
+
+  .sf-showreel-media {
+    max-width: 280px;
+  }
+
+  .sf-showreel-content {
+    text-align: center;
+  }
+
+  .sf-showreel-content .showreel-badge-top {
+    justify-content: center;
+  }
+
+  .sf-showreel-title {
+    font-size: 1.5rem;
+  }
+
+  .sf-showreel-desc {
+    font-size: 0.94rem;
+  }
+
+  .sf-showreel-features {
+    text-align: left;
+  }
+
+  .shortform-grid {
+    grid-template-columns: 1fr;
+    max-width: 320px;
+    margin: 2.25rem auto 0;
+    gap: 2rem;
+  }
+
+  .v-card-title {
+    text-align: center;
+    font-size: 1.2rem;
+  }
+
+  /* Skills, Education & Contact Mobile */
+  .skill-pill {
+    padding: 0.85rem 1.15rem;
+  }
+
+  .software-item {
+    padding: 1rem 1.15rem;
+    gap: 1rem;
   }
 
   .education-card {
-    padding: 2rem;
+    padding: 1.5rem 1.25rem;
   }
 
   .edu-grad-box {
     align-items: flex-start;
   }
 
+  .contact-main-heading {
+    font-size: clamp(1.9rem, 7.5vw, 2.6rem);
+  }
+
+  .contact-subheading {
+    font-size: 0.98rem;
+  }
+
+  .contact-channel-card {
+    padding: 1.15rem 1.25rem;
+    gap: 1rem;
+  }
+
+  .channel-value {
+    font-size: 0.95rem;
+    word-break: break-word;
+  }
+
+  /* Footer Mobile */
+  .site-footer {
+    padding: 3.5rem 0 2rem 0;
+  }
+
+  .footer-content-wrap {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+    padding-bottom: 2.5rem;
+  }
+
+  .footer-links-group {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+
+  .footer-bottom-line {
+    flex-direction: column-reverse;
+    gap: 1rem;
+    text-align: center;
+    padding-top: 1.5rem;
+  }
+
+  /* Modal Mobile */
+  .video-modal {
+    padding: 0.75rem;
+  }
+
+  .modal-topbar,
+  .modal-bottombar {
+    padding: 0.85rem 1rem;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .modal-project-title {
+    font-size: 0.92rem;
+  }
+
+  .project-info-row {
+    grid-template-columns: 1fr;
+  }
+
   .custom-cursor-dot,
   .custom-cursor-ring {
     display: none !important;
+  }
+}
+
+@media (max-width: 420px) {
+  .section {
+    padding: 3.5rem 0;
+  }
+
+  .brand-divider,
+  .brand-tag {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: clamp(1.85rem, 8.8vw, 2.4rem);
   }
 }

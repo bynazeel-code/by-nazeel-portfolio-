@@ -1,0 +1,4 @@
+# Local video files (hosted on Vimeo for web deployment)
+assets/videos/
+.DS_Store
+Thumbs.db

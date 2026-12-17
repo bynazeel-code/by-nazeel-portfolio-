@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nazeel Muhammed — Professional Video Editor & Visual Storyteller. Specializing in cinematic long-form and high-impact short-form video editing, documentary-style narratives, and retro-inspired visuals.">
+  <meta name="keywords" content="Nazeel Muhammed, by.nazeel, Video Editor, Visual Storyteller, Cinematic Video Editing, Short-Form Editor, Long-Form Editor, Documentary Editing, Premiere Pro, After Effects, Kannur, Kerala">
+  <meta name="author" content="Nazeel Muhammed">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nazeel Muhammed | Video Editor & Visual Storyteller">
+  <meta property="og:description" content="Every Frame Tells a Story. Professional video editor specializing in long-form narratives, short-form impact, and retro cinematic aesthetics.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://instagram.com/by.nazeel">
+
+  <title>Nazeel Muhammed | Video Editor & Visual Storyteller</title>
+
+  <!-- Google Fonts: Space Grotesk (Header Brand) + Syne (Display/Headings) + Plus Jakarta Sans (Editorial Body) + JetBrains Mono (Cinematic Timecode) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons for minimal UI glyphs -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cinematic Cursor (Desktop) -->
+  <div class="custom-cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" id="cursor-ring" aria-hidden="true">
+    <span class="cursor-label" id="cursor-label"></span>
+  </div>
+
+  <!-- Minimal Cinematic Curtain Preloader -->
+  <div class="cinematic-preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-content">
+      <span class="preloader-mark">NAZEEL MUHAMMED</span>
+      <span class="preloader-sub">"Every Frame Tells a Story."</span>
+      <div class="preloader-bar"><div class="bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Subtle Film Grain Overlay -->
+  <div class="film-grain-overlay" aria-hidden="true"></div>
+
+  <!-- Minimal Header / Navigation Bar -->
+  <header class="site-header" id="header">
+    <div class="nav-container">
+      <a href="#hero" class="site-brand" aria-label="Nazeel Muhammed — Home">
+        <span class="brand-title">
+          <span class="brand-first">NAZEEL</span>
+          <span class="brand-last">MUHAMMED</span>
+        </span>
+        <span class="brand-divider">/</span>
+        <span class="brand-tag">FILM & EDIT</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="site-nav" id="site-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#featured" class="nav-link">Featured Work</a></li>
+          <li><a href="#shortform" class="nav-link">Short-Form</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#contact" class="nav-link nav-contact-highlight">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Action / Mobile Toggle -->
+      <div class="header-right">
+        <a href="mailto:bynazeel@gmail.com" class="header-email-link" title="Direct Email">
+          <span class="dot-indicator"></span>
+          <span>bynazeel@gmail.com</span>
+        </a>
+
+        <button class="menu-toggle-btn" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="toggle-line line-1"></span>
+          <span class="toggle-line line-2"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION (Full-Screen Opening Experience) -->
+    <section class="hero-section" id="hero">
+      <!-- Cinematic Looping Video Background with Ambient Film Tint -->
+      <div class="hero-video-wrapper">
+        <video class="hero-bg-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=1920&q=80">
+          <!-- Curated high-aesthetic atmospheric cinematic footage -->
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-silhouette-of-a-person-in-the-fog-at-night-42861-large.mp4" type="video/mp4">
+          <source src="https://assets.mixkit.co/videos/preview/mixkit-set-of-plateaus-seen-from-the-sky-in-a-sunset-26070-large.mp4" type="video/mp4">
+        </video>
+        <div class="hero-video-scrim"></div>
+      </div>
+
+      <!-- Top Cinematic Technical Metadata -->
+      <div class="hero-top-meta container">
+        <div class="meta-tag"><span class="rec-dot"></span> 24 FPS • 2.39:1 CINEMATIC • 4K DCI</div>
+        <div class="meta-tag timecode-display" id="hero-timecode">00:01:24:18</div>
+      </div>
+
+      <!-- Main Center Hero Content -->
+      <div class="container hero-content-wrapper">
+        <div class="hero-badge reveal-fade">
+          <span class="badge-line"></span>
+          <span class="badge-text">Video Editor &amp; Visual Storyteller</span>
+          <span class="badge-line"></span>
+        </div>
+
+        <h1 class="hero-title reveal-fade">
+          NAZEEL MUHAMMED
+        </h1>
+
+        <p class="hero-tagline reveal-fade">
+          &ldquo;Every Frame Tells a Story.&rdquo;
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="hero-actions reveal-fade">
+          <a href="#featured" class="btn btn-primary" data-hover="scroll">
+            <span>Explore My Work</span>
+            <i class="fa-solid fa-arrow-down-long"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary" data-hover="scroll">
+            <span>Let's Work Together</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Hero Bottom Indicators -->
+      <div class="hero-bottom-meta container">
+        <div class="scroll-prompt">
+          <span class="scroll-text">SCROLL TO DISCOVER</span>
+          <div class="scroll-line"><span class="scroll-pip"></span></div>
+        </div>
+        <div class="social-quick">
+          <a href="https://instagram.com/by.nazeel" target="_blank" rel="noopener noreferrer" class="social-text-link">
+            <span>INSTAGRAM: @BY.NAZEEL</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT ME SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-lead-label">
+          <span class="index-num">// 01</span>
+          <span class="index-text">IDENTITY &amp; APPROACH</span>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Editorial Portrait Frame -->
+          <div class="about-portrait-wrapper">
+            <div class="portrait-card">
+              <div class="portrait-image-box">
+                <img src="assets/images/nazeel-muhammed.jpg" alt="Nazeel Muhammed — Professional Video Editor" class="portrait-img">
+                <div class="portrait-overlay"></div>
+                <!-- Editorial Film Frame Badge -->
+                <div class="frame-tag frame-bottom-right">NAZEEL MUHAMMED</div>
+              </div>
+              <div class="portrait-caption">
+                <span class="caption-name">Nazeel Muhammed</span>
+                <span class="caption-role">Editor &amp; Storyteller • Kannur, India</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Editorial Narrative Content -->
+          <div class="about-text-content">
+            <h2 class="section-title">About Me</h2>
+
+            <div class="editorial-body">
+              <p class="lead-paragraph">
+                I am a professional video editor with 1.5 years of experience, specializing in short-form and long-form content. My creative approach focuses on storytelling, documentary-style editing, and distinctive retro-inspired visuals.
+              </p>
+
+              <p class="secondary-paragraph">
+                I believe great editing is more than just transitions and effects; it's about creating an experience, building emotion, and keeping viewers engaged. With expertise in Adobe Premiere Pro and After Effects, I combine creative visuals, sound design, pacing, and storytelling to bring ideas to life.
+              </p>
+            </div>
+
+            <!-- Minimalist Pillars -->
+            <div class="about-pillars">
+              <div class="pillar-item">
+                <span class="pillar-num">01</span>
+                <div>
+                  <h4 class="pillar-title">Storytelling &amp; Documentary Style</h4>
+                  <p class="pillar-desc">Pacing shaped by narrative weight, human rhythm, and emotional resonance rather than empty cuts.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">02</span>
+                <div>
+                  <h4 class="pillar-title">Distinctive Retro-Inspired Aesthetics</h4>
+                  <p class="pillar-desc">Analog warmth, organic film grain, authentic color palettes, and timeless visual texture.</p>
+                </div>
+              </div>
+              <div class="pillar-item">
+                <span class="pillar-num">03</span>
+                <div>
+                  <h4 class="pillar-title">Sound Design &amp; Pacing Precision</h4>
+                  <p class="pillar-desc">Sculpting multi-layer soundscapes and micro-timing to keep viewers completely immersed.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED WORK – LONG-FORM VIDEOS & SHOWREEL -->
+    <section class="section work-section" id="featured">
+      <div class="container">
+        <div class="section-header section-header-centered">
+          <h2 class="showreel-section-title">
+            <span class="title-line-1">Showreel</span>
+            <span class="title-line-2">Long Form</span>
+          </h2>
+        </div>
+
+        <!-- 1. Featured Long-Form Showreel (Full Width) -->
+        <div class="showreel-featured-card">
+          <div class="project-frame widescreen-frame showreel-frame">
+            <img src="assets/images/showreel-longform-thumb.jpg" alt="Long-Form Cinematic Showreel Preview" class="project-img">
+            <div class="frame-scrim"></div>
+
+            <button class="cinematic-play-btn video-trigger"
+                    data-video-title="Nazeel Muhammed — Long-Form Cinematic Showreel"
+                    data-video-src="https://player.vimeo.com/video/1256210498?autoplay=1&title=0&byline=0&portrait=0"
+                    data-video-type="embed"
+                    aria-label="Play Long-Form Cinematic Showreel">
+              <span class="play-icon-wrap"><i class="fa-solid fa-play"></i></span>
+              <span class="play-label">WATCH SHOWREEL</span>
+            </button>
+          </div>
+
+          <div class="showreel-caption-row showreel-caption-centered">
+            <p class="showreel-summary">A fast-paced retrospective of my documentary cuts, narrative pacing, multi-track audio architecture, and retro color grading across extended formats.</p>
+          </div>
+        </div>
+
+        <!-- 2. Two Long-Form Projects Side-by-Side -->
+        <div class="longform-grid-2col">
+          <!-- Project 1: Sample 1 -->
+          <article class="cinematic-card-compact">
+            <div class="project-frame compact-frame">
+              <img src="assets/images/doc-trial-thumb.jpg" alt="Sample 1 Preview" class="project-img">
+              <div class="frame-scrim"></div>
+
+              <button class="cinematic-play-btn video-trigger"
+                      data-video-title="Sample 1"
+                      data-video-src="https://player.vimeo.com/video/1256210723?autoplay=1&title=0&byline=0&portrait=0"
+                      data-video-type="embed"
+                      aria-label="Play Sample 1 video">
+                <span class="play-icon-wrap"><i class="fa-solid fa-play"></i></span>
+                <span class="play-label">WATCH FILM</span>
+              </button>
+            </div>
+
+            <div class="compact-info">
+              <h3 class="compact-heading">Sample 1</h3>
+            </div>
+          </article>
+
+          <!-- Project 2: Sample 2 -->
+          <article class="cinematic-card-compact">
+            <div class="project-frame compact-frame">
+              <img src="assets/images/dr-insanity-portfolio-thumb.jpg" alt="Sample 2 Preview" class="project-img">
+              <div class="frame-scrim"></div>
+
+              <button class="cinematic-play-btn video-trigger"
+                      data-video-title="Sample 2"
+                      data-video-src="https://player.vimeo.com/video/1256210893?autoplay=1&title=0&byline=0&portrait=0"
+                      data-video-type="embed"
+                      aria-label="Play Sample 2 video">
+                <span class="play-icon-wrap"><i class="fa-solid fa-play"></i></span>
+                <span class="play-label">WATCH FILM</span>
+              </button>
+            </div>
+
+            <div class="compact-info">
+              <h3 class="compact-heading">Sample 2</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SHORT-FORM VIDEOS & SHOWREEL -->
+    <section class="section shortform-section" id="shortform">
+      <div class="container">
+        <div class="section-header section-header-centered">
+          <h2 class="showreel-section-title">
+            <span class="title-line-1">Showreel</span>
+            <span class="title-line-2">Short Form</span>
+          </h2>
+        </div>
+
+        <!-- 1. Featured Short-Form Showreel -->
+        <div class="shortform-showreel-card">
+          <div class="sf-showreel-media">
+            <div class="sf-showreel-frame">
+              <img src="assets/images/short-form-showreel-thumb.jpg" alt="Short-Form Showreel 2026 Preview" class="sf-showreel-img">
+              <div class="sf-showreel-scrim"></div>
+              <div class="v-badge ratio-tag">9:16 REEL</div>
+              <div class="v-badge time-tag"><i class="fa-regular fa-clock"></i> 00:34</div>
+
+              <button class="vertical-play-trigger video-trigger"
+                      data-video-title="Nazeel Muhammed — Short-Form Showreel 2026"
+                      data-video-src="https://player.vimeo.com/video/1256211079?autoplay=1&title=0&byline=0&portrait=0"
+                      data-video-type="embed"
+                      aria-label="Play Short-Form Showreel 2026">
+                <span class="v-play-circle"><i class="fa-solid fa-play"></i></span>
+                <span class="play-label">WATCH SHOWREEL</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="sf-showreel-content">
+            <div class="showreel-badge-top">
+              <span class="badge-pill-gold"><i class="fa-solid fa-bolt"></i> FEATURED SHORT-FORM SHOWREEL</span>
+              <span class="badge-pill-mono">9:16 VERTICAL • RETENTION HOOKS</span>
+            </div>
+            <h3 class="sf-showreel-title">High-Quality Vertical Reels</h3>
+            <p class="sf-showreel-desc">
+              A high-impact montage of fast-paced 9:16 edits crafted for maximum viewer retention. Demonstrating 3-second hook mechanics, kinetic typography, dynamic sound slams, and seamless match-cuts.
+            </p>
+            <div class="sf-showreel-features">
+              <div class="sf-feature-item">
+                <span class="sf-f-icon"><i class="fa-solid fa-stopwatch"></i></span>
+                <div>
+                  <span class="sf-f-title">0.5s Hook Pacing</span>
+                  <span class="sf-f-sub">Eliminates dead air &amp; stops the scroll</span>
+                </div>
+              </div>
+              <div class="sf-feature-item">
+                <span class="sf-f-icon"><i class="fa-solid fa-volume-high"></i></span>
+                <div>
+                  <span class="sf-f-title">Tactile Audio Design</span>
+                  <span class="sf-f-sub">Whooshes, braams, and bass-synced impact</span>
+                </div>
+              </div>
+              <div class="sf-feature-item">
+                <span class="sf-f-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                <div>
+                  <span class="sf-f-title">Cinematic Color &amp; Polish</span>
+                  <span class="sf-f-sub">Rich color grading, contrast &amp; crisp visual clarity</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Three Sample Short-Form Videos -->
+        <div class="shortform-grid">
+
+          <!-- Short Project 1: Sample 1 -->
+          <article class="vertical-project-card">
+            <div class="vertical-media-frame">
+              <img src="assets/images/short-sample-1-thumb.jpg" alt="Sample 1 Preview" class="vertical-img">
+              <div class="vertical-scrim"></div>
+
+              <button class="vertical-play-trigger video-trigger"
+                      data-video-title="Sample 1" 
+                      data-video-src="https://player.vimeo.com/video/1256211171?autoplay=1&title=0&byline=0&portrait=0" 
+                      data-video-type="embed"
+                      aria-label="Play Sample 1 video">
+                <span class="v-play-circle"><i class="fa-solid fa-play"></i></span>
+                <span class="v-play-text">PLAY PREVIEW</span>
+              </button>
+            </div>
+
+            <div class="vertical-card-details">
+              <h3 class="v-card-title">Sample 1</h3>
+            </div>
+          </article>
+
+          <!-- Short Project 2: Sample 2 -->
+          <article class="vertical-project-card">
+            <div class="vertical-media-frame">
+              <img src="assets/images/short-sample-2-thumb.jpg" alt="Sample 2 Preview" class="vertical-img">
+              <div class="vertical-scrim"></div>
+
+              <button class="vertical-play-trigger video-trigger"
+                      data-video-title="Sample 2" 
+                      data-video-src="https://player.vimeo.com/video/1256211268?autoplay=1&title=0&byline=0&portrait=0" 
+                      data-video-type="embed"
+                      aria-label="Play Sample 2 video">
+                <span class="v-play-circle"><i class="fa-solid fa-play"></i></span>
+                <span class="v-play-text">PLAY PREVIEW</span>
+              </button>
+            </div>
+
+            <div class="vertical-card-details">
+              <h3 class="v-card-title">Sample 2</h3>
+            </div>
+          </article>
+
+          <!-- Short Project 3: Sample 3 -->
+          <article class="vertical-project-card">
+            <div class="vertical-media-frame">
+              <img src="assets/images/short-sample-3-thumb.jpg" alt="Sample 3 Preview" class="vertical-img">
+              <div class="vertical-scrim"></div>
+
+              <button class="vertical-play-trigger video-trigger"
+                      data-video-title="Sample 3" 
+                      data-video-src="https://player.vimeo.com/video/1256211517?autoplay=1&title=0&byline=0&portrait=0" 
+                      data-video-type="embed"
+                      aria-label="Play Sample 3 video">
+                <span class="v-play-circle"><i class="fa-solid fa-play"></i></span>
+                <span class="v-play-text">PLAY PREVIEW</span>
+              </button>
+            </div>
+
+            <div class="vertical-card-details">
+              <h3 class="v-card-title">Sample 3</h3>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SKILLS & SOFTWARE SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-lead-label">
+          <span class="index-num">// 04</span>
+          <span class="index-text">TECHNICAL &amp; CREATIVE ARSENAL</span>
+        </div>
+
+        <div class="section-header">
+          <h2 class="section-title">Skills &amp; Software</h2>
+          <p class="section-subtitle">
+            A refined balance of creative storytelling instincts and master-level post-production software workflows.
+          </p>
+        </div>
+
+        <div class="skills-layout-grid">
+          <!-- Creative Skills Column -->
+          <div class="skills-block">
+            <div class="block-header">
+              <span class="block-icon"><i class="fa-solid fa-film"></i></span>
+              <h3 class="block-heading">Creative Skills</h3>
+            </div>
+
+            <ul class="creative-skills-list">
+              <li class="skill-pill">
+                <span class="pill-bullet"></span>
+                <span class="pill-name">Video Editing</span>
+              </li>
+              <li class="skill-pill">
+                <span class="pill-bullet"></span>
+                <span class="pill-name">Motion Graphics</span>
+              </li>
+              <li class="skill-pill">
+                <span class="pill-bullet"></span>
+                <span class="pill-name">Color Grading</span>
+              </li>
+              <li class="skill-pill">
+                <span class="pill-bullet"></span>
+                <span class="pill-name">Sound Design</span>
+              </li>
+              <li class="skill-pill">
+                <span class="pill-bullet"></span>
+                <span class="pill-name">Storytelling</span>
+              </li>
+              <li class="skill-pill">
+                <span class="pill-bullet"></span>
+                <span class="pill-name">Documentary Editing</span>
+              </li>
+              <li class="skill-pill">
+                <span class="pill-bullet"></span>
+                <span class="pill-name">AI-Powered Creative Workflows</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Software Arsenal Column -->
+          <div class="skills-block">
+            <div class="block-header">
+              <span class="block-icon"><i class="fa-solid fa-laptop-code"></i></span>
+              <h3 class="block-heading">Software Suite</h3>
+            </div>
+
+            <div class="software-cards-stack">
+
+              <div class="software-item">
+                <div class="software-badge-square pr">Pr</div>
+                <div class="software-text">
+                  <span class="sw-name">Adobe Premiere Pro</span>
+                  <span class="sw-role">Primary NLE • Multi-Cam • Timeline Mastery</span>
+                </div>
+              </div>
+
+              <div class="software-item">
+                <div class="software-badge-square ae">Ae</div>
+                <div class="software-text">
+                  <span class="sw-name">Adobe After Effects</span>
+                  <span class="sw-role">Motion Graphics • Visual Effects • Kinetic Titles</span>
+                </div>
+              </div>
+
+              <div class="software-item">
+                <div class="software-badge-square ps">Ps</div>
+                <div class="software-text">
+                  <span class="sw-name">Adobe Photoshop</span>
+                  <span class="sw-role">Asset Isolation • Editorial Graphics • Texture Design</span>
+                </div>
+              </div>
+
+              <div class="software-item">
+                <div class="software-badge-square ai">Ai</div>
+                <div class="software-text">
+                  <span class="sw-name">Adobe Illustrator</span>
+                  <span class="sw-role">Vector Graphics • Custom Badges • Iconography</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. EDUCATION SECTION -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-lead-label">
+          <span class="index-num">// 05</span>
+          <span class="index-text">ACADEMIC FOUNDATION</span>
+        </div>
+
+        <div class="education-card">
+          <div class="edu-header-row">
+            <div>
+              <span class="edu-status-badge">CURRENTLY ENROLLED</span>
+              <h2 class="edu-institution">SAFI Institute of Advanced Study</h2>
+              <span class="edu-location"><i class="fa-solid fa-location-dot"></i> Malappuram, Kerala, India</span>
+            </div>
+            <div class="edu-grad-box">
+              <span class="grad-label">EXPECTED GRADUATION</span>
+              <span class="grad-year">2029</span>
+            </div>
+          </div>
+
+          <div class="edu-details-grid">
+            <div class="edu-info-item">
+              <span class="info-k">COURSE</span>
+              <span class="info-v">Multimedia</span>
+            </div>
+            <div class="edu-info-item">
+              <span class="info-k">CURRENT ACADEMIC YEAR</span>
+              <span class="info-v">First Year</span>
+            </div>
+            <div class="edu-info-item">
+              <span class="info-k">CORE EMPHASIS</span>
+              <span class="info-v">Visual Communication, Digital Media &amp; Storytelling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-lead-label">
+          <span class="index-num">// 06</span>
+          <span class="index-text">INITIATE COLLABORATION</span>
+        </div>
+
+        <div class="contact-editorial-header">
+          <h2 class="contact-main-heading">Let's Create Something Together.</h2>
+          <p class="contact-subheading">
+            Whether it's an ambitious long-form documentary, a high-velocity short-form campaign, or a retro-inspired visual project &mdash; reach out directly through any channel below.
+          </p>
+        </div>
+
+        <div class="contact-editorial-layout">
+
+          <!-- Direct Channels Grid -->
+          <div class="contact-channels-column">
+            
+            <!-- Phone Channel -->
+            <a href="tel:7994201766" class="contact-channel-card" aria-label="Call Nazeel Muhammed at 7994201766">
+              <div class="channel-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="channel-info">
+                <span class="channel-label">PHONE / DIALER</span>
+                <span class="channel-value">7994201766</span>
+              </div>
+              <div class="channel-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </a>
+
+            <!-- Email Channel -->
+            <a href="mailto:bynazeel@gmail.com" class="contact-channel-card" aria-label="Send email to bynazeel@gmail.com">
+              <div class="channel-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="channel-info">
+                <span class="channel-label">DIRECT EMAIL</span>
+                <span class="channel-value">bynazeel@gmail.com</span>
+              </div>
+              <div class="channel-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </a>
+
+            <!-- Instagram Channel -->
+            <a href="https://instagram.com/by.nazeel" target="_blank" rel="noopener noreferrer" class="contact-channel-card" aria-label="Open Instagram profile @by.nazeel">
+              <div class="channel-icon"><i class="fa-brands fa-instagram"></i></div>
+              <div class="channel-info">
+                <span class="channel-label">INSTAGRAM PROFILE</span>
+                <span class="channel-value">@by.nazeel</span>
+              </div>
+              <div class="channel-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
+            </a>
+
+            <div class="availability-notice">
+              <span class="pulse-indicator"></span>
+              <span>Available for independent films, creator partnerships, and remote edits worldwide.</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-content-wrap">
+      <div class="footer-primary">
+        <h3 class="footer-brand-title">NAZEEL MUHAMMED</h3>
+        <p class="footer-quote">&ldquo;Every Frame Tells a Story.&rdquo;</p>
+      </div>
+
+      <div class="footer-links-group">
+        <a href="https://instagram.com/by.nazeel" target="_blank" rel="noopener noreferrer" class="footer-nav-link">
+          <i class="fa-brands fa-instagram"></i> Instagram (@by.nazeel)
+        </a>
+        <a href="mailto:bynazeel@gmail.com" class="footer-nav-link">
+          <i class="fa-solid fa-envelope"></i> bynazeel@gmail.com
+        </a>
+        <a href="tel:7994201766" class="footer-nav-link">
+          <i class="fa-solid fa-phone"></i> 7994201766
+        </a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom-line">
+      <p class="copyright-text">&copy; 2026 Nazeel Muhammed. All rights reserved.</p>
+      <a href="#hero" class="scroll-top-link" aria-label="Back to top">
+        <span>TOP</span>
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- 11. IMMERSIVE VIDEO LIGHTBOX MODAL -->
+  <div class="video-modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-window">
+      <div class="modal-topbar">
+        <span class="modal-project-title" id="modal-title">Cinematic Preview</span>
+        <button class="modal-close" id="modal-close" aria-label="Close video player">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="modal-video-box" id="modal-video-box">
+        <!-- Interactive Video Tag or Embed injected via JS -->
+      </div>
+
+      <div class="modal-bottombar">
+        <span class="modal-meta-note">Nazeel Muhammed &bull; Portfolio Video Showcase</span>
+        <a href="#contact" class="modal-collab-btn" id="modal-collab-btn">Discuss A Project</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
