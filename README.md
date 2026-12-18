@@ -61,7 +61,7 @@
 7. **Contact Section**
    - Heading: **Let's Create Something Together.**
    - Clean, centered direct connection channels:
-     - **Phone**: [7994201766](tel:7994201766) (launches phone dialer)
+     - **WhatsApp**: [6282665679](https://wa.me/916282665679) (opens WhatsApp chat)
      - **Email**: [bynazeel@gmail.com](mailto:bynazeel@gmail.com) (launches default email client)
      - **Instagram**: [@by.nazeel](https://instagram.com/by.nazeel) (opens Instagram profile)
    - Real-time availability notice for independent films and global collaborations.
